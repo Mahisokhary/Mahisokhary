@@ -1,4 +1,3 @@
-# FUCK ISLAMIC REPUBLIC
 
 ## Who am i?
 - Name: Mahan Nasseri
